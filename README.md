@@ -22,6 +22,7 @@ Il Report Finale documenta l'organizzazione e l'esito complessivo del lavoro del
 3. **Carico e distribuzione del lavoro** (`sections/03_Carico_Distribuzione.tex`): stima delle ore/persona per deliverable e commento sugli squilibri.
 4. **Criticità** (`sections/04_Criticita.tex`): problemi principali del progetto e come sono stati risolti.
 5. **Autovalutazione** (`sections/05_Autovalutazione.tex`): giudizio sul lavoro di gruppo e autovalutazione per ciascun membro.
+6. **Video e business plan** (`sections/06_Video_BusinessPlan.tex`): video per la challenge, video demo per l'esame e sintesi del modello economico B2G.
 
 ---
 
