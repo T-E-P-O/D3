@@ -1,4 +1,17 @@
 \section{Criticità}
 
-% Da completare con le risposte del team: problemi principali del progetto
-% e come sono stati risolti.
+Le principali criticità incontrate dal gruppo e le soluzioni adottate, tutte chiuse o in chiusura prima della consegna finale, sono state le seguenti.
+
+\textbf{Integrazione tardiva del prodotto sul branch principale.} Lo sviluppo del frontend è avanzato su una lunga catena di branch tematici, mentre il branch principale restava a lungo uno scheletro non dimostrativo. Il gruppo ha riconosciuto il rischio e ha pianificato l'integrazione completa del prodotto sul branch principale tramite pull request dal branch di punta, con verifica della pipeline di integrazione continua, in modo che il repository consegnato contenga il sistema completo e compilabile.
+
+\textbf{Tracciabilità tra D1 e D2.} Nella redazione del D2 alcuni identificativi dei requisiti sono stati rinumerati rispetto al D1, indebolendo la matrice di tracciabilità. La criticità è stata affrontata riallineando la documentazione e rigenerando la matrice requisiti--user story--criteri di accettazione--test con significati coerenti tra i due deliverable.
+
+\textbf{Indirizzo della demo pubblica.} I documenti dichiaravano inizialmente un indirizzo della demo non più attivo, mentre il servizio funzionante era raggiungibile a un indirizzo diverso. Tutti i riferimenti (documenti, README, profilo dell'organizzazione GitHub) sono stati allineati all'indirizzo effettivamente funzionante e verificati con un controllo puntuale dei link.
+
+\textbf{Dati dimostrativi e dati reali.} Il sistema è stato sviluppato e dimostrato con un dataset sintetico dichiarato, in attesa dei dati del Comune. Quando il Comune di Trento ha fornito i consumi reali di otto scuole (elettricità 2017--2025 e gas 2023--2025), il gruppo ha analizzato i dati, costruito il baseline misurato e preparato il pilot con provenienza reale separata dal dataset dimostrativo, completando le informazioni mancanti (superfici, indirizzi, catalogo degli interventi) con il referente comunale.
+
+\textbf{Sicurezza della demo.} La demo pubblica è nata senza autenticazione, con gli endpoint di scrittura aperti. Prima della consegna il gruppo ha pianificato e applicato la protezione delle scritture e la restrizione delle configurazioni permissive, mantenendo la lettura libera per la valutazione, e ha dichiarato la scelta nella documentazione.
+
+\textbf{Distribuzione dei contributi su GitHub.} La centralizzazione dei commit in capo al project leader, dovuta alla sua maggiore familiarità con GitHub, rischiava di rendere poco leggibile il contributo degli altri componenti. Il gruppo ha chiarito ruoli e attività in questo report e ha reso il processo più trasparente con issue assegnate, pull request revisionate e la tabella del carico di lavoro, che misura le ore effettive e non i soli commit.
+
+Nel complesso le criticità sono state gestite con lo stesso metodo: individuarle esplicitamente, registrarle come issue, correggerle prima della consegna e dichiararle nella documentazione invece di nasconderle.
