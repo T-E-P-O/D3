@@ -6,6 +6,8 @@ Repository ufficiale del **Deliverable D3** (*Report Finale*) per il progetto **
 - **Deliverable D1 (Requisiti):** [https://github.com/T-E-P-O/D1](https://github.com/T-E-P-O/D1)
 - **Deliverable D2 (Sviluppo e Architettura):** [https://github.com/T-E-P-O/D2](https://github.com/T-E-P-O/D2)
 - **Demo online (Render):** [https://tepo.onrender.com](https://tepo.onrender.com)
+- **Release corrente:** [v1.4](https://github.com/T-E-P-O/D3/releases/tag/v1.4) (PDF `TEPO-D3_v1.4.pdf` tra gli asset)
+- **Video della challenge:** [https://github.com/T-E-P-O/challenge-video](https://github.com/T-E-P-O/challenge-video)
 - **Team di sviluppo (Gruppo T14):**
   - Mirco Negri
   - Gabriele Duca
